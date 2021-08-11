@@ -1,0 +1,27 @@
+$schema: Dialog
+
+对话:
+
+  人物列表:
+    - 姓名: 邹小强
+      地址: https://static.cleword.cn/images/ueL6R0WWghYPGIMLq3n6J.png
+      
+    - 姓名: 我
+      方向: right
+      地址: https://static.cleword.cn/images/tNfRqu3KAkrMnC0vRHmp-.jpg
+
+
+
+  内容:
+    
+    - 发言:
+        谁: 邹小强
+        说:
+        - （简单作业：用PPT）
+        
+        
+    
+    - 发言:
+        谁: 邹小强
+        说:
+        - （分步作业：用作业系统/问卷星分步完成）

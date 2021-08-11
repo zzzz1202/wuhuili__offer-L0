@@ -1,0 +1,26 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: L3【日程规划】
+
+  内容:
+
+    - 图文:
+        图片: https://static.cleword.cn/images/CEFvNdUFdCqGODHR9PTH1.png
+        文本: 早上来到公司，你想起昨天的方案还没写完，趁现在没人打扰，先赶紧把方案写完吧！
+
+    - 图文:
+        图片: https://static.cleword.cn/images/bI7GvJhSGkq_Q948qO7Uj.png
+        文本: 打开word刚敲了几个字，突然想起来今天是月底，该提报销了！已经攒了一堆发票了。
+        
+    - 图文:
+        图片: https://static.cleword.cn/images/_VqUetQ2DlsIWpVImZrpz.png
+        文本: 对了，下午2点还要开部门的月度复盘会，啊还没开始写这个月的总结！    
+        
+    - 图文:
+        图片: https://static.cleword.cn/images/I_EV_37U1Z5__ohSyfrgv.png
+        文本: 晚上还要和朋友聚会，餐厅也还没定下来.....    
+        
+    - 图文:
+        图片: https://static.cleword.cn/images/SQA-oiMP2x-npT8yFLqmz.png
+        文本: 天哪！怎么这么多事情！完全没办法静下心来写方案！
