@@ -5,6 +5,7 @@ $schema: Slideshow
 
   内容:
 
-    - 图片:
-        https://static.cleword.cn/images/6581yuz0-BH7JciwqjRMQ.png
         
+    - 图文:
+        图片: https://static.cleword.cn/images/6581yuz0-BH7JciwqjRMQ.png
+        文本: L0 先导课
