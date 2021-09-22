@@ -24,7 +24,7 @@ $schema: Dialog
 
   人物列表:
     - 姓名: 小哈哥
-      地址: https://static.cleword.cn/images/1DPiOGqEYTQM-iQRGs8YF.png
+      地址: https://static.cleword.cn/uploads/89ffb262/afXMw88Otp79OeVOnJAO9.webp.png
       
     - 姓名: 我
       方向: right
@@ -39,7 +39,7 @@ $schema: Dialog
     - 发言:
         谁: 小哈哥
         说:
-        - 你好，我是本次课程的讲师：小哈哥。
+        - 你好！我是本次课程的讲师：小哈哥。
         - 在正式学习课程之前，我们先来互相认识一下吧！
 
     - 大纲:
