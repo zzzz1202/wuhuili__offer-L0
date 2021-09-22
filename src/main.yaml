@@ -95,25 +95,43 @@ $schema: Dialog
         选项:
           - 这17天的课程，是怎么安排的呢？   
 
-        说:
-        - |  
-          我觉得应该是对整个国家来说都非常重要的战略吧！
+
 
     - 发言:
         谁: 小哈哥
         说:
         - |  
           下面，我先跟你简单介绍一下我们的课程大纲和上课安排吧！
-          本次课程一共包括四个板块，分别是
-          1️⃣职业定位
-          2️⃣简历优化
-          3️⃣面试技巧
-          4️⃣薪资+offer
 
+    - 发言:
+        谁: 小哈哥
+        说:
+        - |  
+          本次课程一共包括**四个板块**，分别是
+          1️⃣ 职业定位
+          2️⃣ 简历优化
+          3️⃣ 面试技巧
+          4️⃣ 薪资+offer
 
+    - 发言:
+        谁: 小哈哥
+        说:
+        - 我们先来看一下每节课的课程内容。
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/89ffb262/EpjGkw4L47Qpfspu_DZbz.webp.jpg
         
+    - 图片:
+        地址: https://static.cleword.cn/uploads/89ffb262/zWYS8c8dLm_9ma8bsuEsW.webp.png
 
+    - 发言:
+        谁: 小哈哥
+        说:
+        - |  
+          如果你是应届毕业生的话，我们还额外附赠了一节「校招专场」，帮你掌握从群面中脱颖而出的秘籍！
 
+    - 图片:
+        地址: https://static.cleword.cn/uploads/89ffb262/0X9tDIAsJhFVxDGMlxBqd.webp.jpg
         
     - 大纲:
         标题: 2. 课程介绍
